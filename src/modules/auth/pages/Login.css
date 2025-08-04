@@ -1,0 +1,154 @@
+/* src/modules/auth/pages/Login.css */
+
+/* 1. Fonte Inter (Google Fonts) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* 2. Reset e fundo */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html, body, #root {
+  height: 100%;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #0F172A 0%, #000000 100%);
+}
+
+/* 3. Container principal */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+/* 4. Título */
+.login-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 2rem;
+}
+@media (max-width: 480px) {
+  .login-title {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* 5. Mensagem de erro */
+.error-message {
+  width: 100%;
+  max-width: 24rem;
+  background: #FEF2F2;
+  color: #B91C1C;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  margin-bottom: 1.5rem;
+}
+
+/* 6. Formulário */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 24rem;
+  gap: 1rem;
+}
+@media (min-width: 768px) {
+  .login-form {
+    max-width: 28rem;
+    gap: 1.25rem;
+  }
+}
+
+/* 7. Labels */
+.form-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #E5E7EB;
+  margin-bottom: 0.25rem;
+}
+
+/* 8. Inputs */
+.form-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  color: #1F2937;
+  background: #FFFFFF;
+  border: 1px solid transparent;
+  border-radius: 0.375rem;
+  text-align: center;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.form-input:focus {
+  outline: none;
+  border-color: #2563EB;
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.2);
+}
+
+/* 9. Botão */
+.login-button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  background: #2563EB;
+  border: none;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin: 0 auto;
+  display: block;
+  min-width: 8rem;
+}
+.login-button:hover:not(:disabled) {
+  background: #1E40AF;
+}
+.login-button:disabled {
+  background: #93C5FD;
+  cursor: default;
+}
+
+/* 10. Link “Esqueci minha senha” */
+.forgot-link {
+  margin-top: 1.5rem;
+}
+.forgot-link a {
+  font-size: 0.875rem;
+  color: #D1D5DB;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.forgot-link a:hover {
+  color: #F3F4F6;
+  text-decoration: underline;
+}
+
+/* 11. Footer */
+.login-footer {
+  margin-top: 2rem;
+  font-size: 0.75rem;
+  color: #9CA3AF;
+}
+
+/* 12. Ajustes finais para desktop */
+@media (min-width: 1024px) {
+  .login-container {
+    padding: 0;
+  }
+  .login-title {
+    font-size: 3rem;
+    margin-bottom: 2.5rem;
+  }
+  .login-form {
+    max-width: 32rem;
+  }
+}
